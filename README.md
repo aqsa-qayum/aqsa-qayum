@@ -9,14 +9,13 @@
 - **Specialization:** Software Engineering, AI-Powered Web Apps Developement, Blockchain Web Apps Developement 🔍
 
 ## Education
-- **MSc in Artificial Intelligence and Data science, Technical University of Czestochowa, Poland 🎓**
 - **BS in Computer Science, Lahore College for Women University 🎓**
 
 ## Technical Expertise
 
 | Programming Languages | Frameworks and Libraries            | Databases           | Third party Apis and Payment gateways| Third party Apis and Payment gateways|
 |-----------------------|-------------------------------------|---------------------|--------------------------------------|--------------------------------------|
-| JavaScript, TypeScript| Node.js, React, Next.js, NestJS     | MySQL, PostgreSQL   | OpenAI, Stripe, Paypal               | Deepseek-R1, IBM-Watxonx.AI          |
+| JavaScript, TypeScript| Node.js, React, Next.js, NestJS     | MySQL, PostgreSQL   | OpenAI, Stripe, Paypal, LinkedIn               | Deepseek-R1, IBM-Watxonx.AI          |
 | Solidity, Python, HTML| NestJS, Angular, VueJS, Redux       | MongoDB, Firestore  |                                      | Claud-AI, LLM Models, Ollama,        |
 | HTML, CSS             | Web3.js, Selenium, Jest, Vitest     |                     |                                      | GPT-3.0, GPT-3.5GPT-4.5              |
 |                       | Monday.com, Aittable                |                     |                                      |                                      |
