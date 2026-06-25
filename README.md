@@ -3,15 +3,14 @@
 ## AQSA QAYYUM - Tech Enthusiast 🌟👋
 
 ## Contact Information
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talhazee18@gmail.com) [![Muhammad Talha Zulfiqar's Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://talhacode.com/)
-
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talhazee18@gmail.com)
 ## Professional Summary
 - **Role:** Full Stack Sofweare Engineer 🏗️
 - **Specialization:** Software Engineering, AI-Powered Web Apps Developement, Blockchain Web Apps Developement 🔍
 
 ## Education
 - **MSc in Artificial Intelligence and Data science, Technical University of Czestochowa, Poland 🎓**
-- **BS Information Technology, Virtual University of Pakistan 🎓**
+- **BS in Computer Science, Lahore College for Women University 🎓**
 
 ## Technical Expertise
 
